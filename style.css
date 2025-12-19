@@ -1,0 +1,20 @@
+body {
+    background: black;
+    color: lime;
+    font-family: "Courier New", monospace;
+    text-align: center;
+}
+
+canvas {
+    border: 3px solid lime;
+    background: #001100;
+    margin-top: 10px;
+}
+
+button {
+    background: black;
+    color: lime;
+    border: 2px solid lime;
+    padding: 8px 16px;
+    cursor: pointer;
+}
